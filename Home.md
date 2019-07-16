@@ -17,5 +17,5 @@ Bienvenue sur le wiki de MinecraftDiscordRichPresence!
 |----------------|-------------------------------|-----------------------------|--------|
 |`advancedstatus`  |`true`               |Ici laissez "true" si vous voulez un status avnacé sinon mettez "false".|[lien](https://imgur.com/8E0tvVu)|
 |`applicationID`   |`012345678912345678` |  Ici mettez le client id de votre application            |[lien](https://imgur.com/q2pgQZh)|
-|`largeimage`      |`logo`               | Ici mettez le nom de votre image (celle dans RichPresence -> Art Assets)|[lien](https://imgur.com/8E0tvVu)|
+|`largeimage`      |`logo`               | Ici mettez le nom de votre image (celle dans [RichPresence -> Art Assets](https://i.imgur.com/QHc6h8b.png))|[lien](https://imgur.com/8E0tvVu)|
 |`largeimagetext`  |`Mon serveur`        | Ici mettez le texte qui s'affichera quand vous passerez la souris sur l'image.| [lien](https://imgur.com/GgSFMZC)|

@@ -1,13 +1,15 @@
 Bienvenue sur le wiki de MinecraftDiscordRichPresence!
 
 
-### **Installation:**
 
+## **Installation:**
 - Télécharger le mod [ici](https://github.com/M4TH1EU/MinecraftDiscordRichPresence/releases).
 - Ajouter le mod à votre jeu (dans le dossier mods/)
 - Lancer le jeu afin de créer le fichier de configuration.
 
-### **Configuration**
+## **Configuration:**
+
+**/!\ Prérequis : [Installation](#installation)⬆️ /!\\**
 - Rendez vous dans le dossier de votre jeu (exemple: .minecraft)
 - Puis aller dans le dossier config/ et ouvrez le fichier ``richpresence.cfg`` avec un éditeur de texte. *(évitez le bloc-notes de windows...)*
 - Dans ce fichier vous aller retrouver plusieurs paramètres et voici plus d'infos sur ces derniers.

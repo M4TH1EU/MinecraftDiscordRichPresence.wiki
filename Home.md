@@ -3,7 +3,7 @@ Bienvenue sur le wiki de MinecraftDiscordRichPresence!
 
 
 ## **Installation:**
-**Avant tout, il va falloir créer une application sur le [panel Développeur de Discord](https://discordapp.com/developers/applications/).**
+**Avant tout, assurez vous d'avoir créer une application sur le [panel Développeur de Discord](https://discordapp.com/developers/applications/).**
 
 - Télécharger le mod [ici](https://github.com/M4TH1EU/MinecraftDiscordRichPresence/releases).
 - Ajouter le mod à votre jeu (dans le dossier mods/)

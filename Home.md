@@ -2,6 +2,8 @@
 
 
 # Bienvenue sur le wiki de MinecraftDiscordRichPresence!
+
+(English wiki here ➡️ )
 ## **Installation:**
 **Avant tout, assurez vous d'avoir créer une application sur le [panel développeur de Discord](https://discordapp.com/developers/applications/).**
 

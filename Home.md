@@ -7,15 +7,16 @@
 ## **Installation:**
 **Avant tout, assurez vous d'avoir créer une application sur le [panel développeur de Discord](https://discordapp.com/developers/applications/).**
 
-- Télécharger le mod [ici](https://github.com/M4TH1EU/MinecraftDiscordRichPresence/releases).
+- Télécharger le mod [ici](https://www.curseforge.com/minecraft/mc-mods/custom-rich-presence/).
 - Ajouter le mod à votre jeu (dans le dossier mods/)
-- Lancer le jeu afin de créer le fichier de configuration.
+
 
 ## **Configuration:**
 
 **/!\ Prérequis : [Installation](#installation)⬆️ /!\\**
 - Rendez vous dans le dossier de votre jeu (exemple: .minecraft)
-- Rendez-vous dans le dossier config/ et ouvrez le fichier ``richpresence.json`` avec un éditeur de texte. *(évitez le bloc-notes de windows...)*
+- Rendez-vous dans le dossier mods/ et ouvrez le fichier ``MinecraftCustomRichPresence-VX.X-1.12.2.jar.jar`` avec 7Zip ou WinRAR. *(évitez l'outil de Windows...)*
+- Rendez-vous dans le dossier config/ et ouvrez le fichier ``richpresence.json`` avec un éditeur de texte comme Sublime Text. *(évitez le bloc-notes de windows...)*
 - Dans ce fichier vous aller retrouver plusieurs paramètres et voici plus d'infos sur ces derniers.
 
 Fichier de config :
@@ -58,12 +59,22 @@ Fichier de config :
 ```
 
 Prennons le bout par bout : 
+
+```json
+  "_comment": "Variables disponibles :",
+  "_comment2": "%player-name% - Nom du joueur.",
+  "_comment3": "%server-connected-player% - Nombre de joueur connecté au serveur.",
+  "_comment4": "%server-max-slot% - Nombre de slots du serveur",
+  "server-ip": "mc.hypixel.net",
+```
+Si vous voulez utiliser l'une de ces variables, mettez simplement leurs noms dans les champs ``message``.
+___
 ```json
 "server-ip": "mc.hypixel.net",
 "server-port": "25565",
 ```
 Ici vous pouvez définir l'adresse IP et le port de votre serveur si vous souhaitez utiliser les variables ``%server-connected-player%`` et/ou ``%server-max-slot%``.
-
+___
 ```json
 "application-settings": {
     "applicationID": "601875975533232158",
@@ -75,7 +86,7 @@ Cette partie est très importante, c'est celle qui va indiquer au mod quelle app
 - ``applicationID`` correspond au "Client ID" que vous pouvez retrouvez sur la page principale de votre application sur le panel développeur de Discord.
 - ``large-image-name`` correspond au nom que vous avez donné [à l'image que vous voulez afficher en gros sur votre profile](https://imgur.com/G9pWLLa) dans le menu [Rich Presence -> Art Assets](https://i.imgur.com/MtjQL9u.png) de votre application Discord.
 - ``large-image-text`` correspond au texte que vous voulez afficher sur votre profile [quand vous passez votre souris sur l'image](https://i.imgur.com/KnGFdpX.
-
+___
 ```json
 "advanced-status-custom": {
     "onJoinServer": {
@@ -108,9 +119,8 @@ On retrouve plusieurs "blocs":
 - ``inPauseMenu`` : Quand le joueur ouvre le menu pause (ESC).
 - ``inMainMenu`` : Quand le joueur est dans le menu principal (Lancement du jeu)
 - ``inInventory`` : Quand le joueur ouvre son inventaire.
-
+___
 Vous pourrez voir un variable ``enable`` dans chaque "bloc", cette dernière sert à activer ou nous le "bloc" en question.
+___
 
-Si vous avez un soucis venez me voir sur Discord -> ``M4TH1EU#0001``
-
-</details>
+**Si vous avez un soucis venez me voir sur Discord** -> ``M4TH1EU#0001``

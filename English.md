@@ -17,7 +17,8 @@
 - In this file you will find several parameters and here are more informations about them.
 
 Config file :
-*By default the file is in French (because I am French 😄), here I translated the file so you can understand better.
+
+*By default the file is in French (because I am French 😄), here I translated the file so you can understand better.*
 ```json
 {
   "_comment": "Avaibles variables:",
@@ -65,6 +66,7 @@ Take it step by step :
   "_comment4": "%server-max-slot% - Number of server slots",
 ```
 If you what to use on of these variables, simply put their names in the ``message`` fields.
+
 
 ```json
 "server-ip": "mc.hypixel.net",

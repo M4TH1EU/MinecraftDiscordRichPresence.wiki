@@ -88,7 +88,9 @@ ___
   "state": "%server-connected-player%/%server-max-slot% joueurs connectés",
 ```
 Cette partie sert à afficher "l'état" du jeu. _(C'est la troisième ligne du richpresence)_
+
 ![](https://i.imgur.com/coYDn1o.png)
+
 ___
 ```json
 "application-settings": {

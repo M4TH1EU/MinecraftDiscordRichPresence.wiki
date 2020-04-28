@@ -139,6 +139,7 @@ There are several "blocks":
 - ``inMainMenu`` : When the player is in the mainmenu.
 - ``inInventory`` : When the player open his inventory.
 ___
-You will see an ``enable`` variable in each "block", the latter is used to activate or we activate the "block" in question.
+You will see an ``enable`` variable in each "block", the latter is used to activate or not activate the "block" in question.  
+You will see an ``enable`` variable in each "showState", this last one is used to display or not "state" defined above.
 ___
-**If you have a problem, come see me on Discord** -> ``M4TH1EU#0001``
+**If you have a problem, come see me on Discord** -> ``M4TH1EU_#0001``

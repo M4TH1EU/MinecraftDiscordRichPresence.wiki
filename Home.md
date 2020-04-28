@@ -3,7 +3,8 @@
 
 # Bienvenue sur le wiki de MinecraftDiscordRichPresence!
 
-(English wiki here ➡️ )
+[(English wiki here)](https://github.com/M4TH1EU/MinecraftDiscordRichPresence/wiki/English)
+
 ## **Installation:**
 **Avant tout, assurez vous d'avoir créer une application sur le [panel développeur de Discord](https://discordapp.com/developers/applications/).**
 
@@ -28,6 +29,8 @@ Fichier de config :
   "_comment4": "%server-max-slot% - Nombre de slots du serveur",
   "server-ip": "mc.hypixel.net",
   "server-port": "25565",
+  "state": "%server-connected-player%/%server-max-slot% joueurs connectés",
+
   "application-settings": {
     "applicationID": "601875975533232158",
     "large-image-name": "discord_logo",
@@ -36,22 +39,27 @@ Fichier de config :
   "advanced-status-custom": {
     "onJoinServer": {
       "enable": true,
+      "showState": true,
       "message": "En jeu."
     },
     "onQuitServer": {
       "enable": true,
+      "showState": false,
       "message": "Dans le menu principal."
     },
     "inPauseMenu": {
       "enable": true,
+      "showState": true,
       "message": "Dans le menu pause."
     },
     "inMainMenu": {
       "enable": true,
+      "showState": false,
       "message": "Dans le menu principal."
     },
     "inInventory": {
       "enable": false,
+      "showState": true,
       "message": "Dans l'inventaire."
     }
   }
@@ -74,6 +82,13 @@ ___
 "server-port": "25565",
 ```
 Ici vous pouvez définir l'adresse IP et le port de votre serveur si vous souhaitez utiliser les variables ``%server-connected-player%`` et/ou ``%server-max-slot%``.
+
+___
+```json
+  "state": "%server-connected-player%/%server-max-slot% joueurs connectés",
+```
+Cette partie sert à afficher "l'état" du jeu. _(C'est la troisième ligne du richpresence)_
+![](https://i.imgur.com/coYDn1o.png)
 ___
 ```json
 "application-settings": {
@@ -120,7 +135,9 @@ On retrouve plusieurs "blocs":
 - ``inMainMenu`` : Quand le joueur est dans le menu principal (Lancement du jeu)
 - ``inInventory`` : Quand le joueur ouvre son inventaire.
 ___
-Vous pourrez voir un variable ``enable`` dans chaque "bloc", cette dernière sert à activer ou nous le "bloc" en question.
+Vous pourrez voir une variable ``enable`` dans chaque "bloc", cette dernière sert à activer ou non le "bloc" en question.
+Vous pourrez voir une variable ``showState`` dans chaque "bloc", cette dernière sert à afficher ou non "l'état" défini plus haut.
+
 ___
 
 **Si vous avez un soucis venez me voir sur Discord** -> ``M4TH1EU#0001``

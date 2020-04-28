@@ -108,22 +108,27 @@ ___
 "advanced-status-custom": {
     "onJoinServer": {
       "enable": true,
+      "showState": true,
       "message": "En jeu."
     },
     "onQuitServer": {
       "enable": true,
+      "showState": false,
       "message": "Dans le menu principal."
     },
     "inPauseMenu": {
       "enable": true,
+      "showState": true,
       "message": "Dans le menu pause."
     },
     "inMainMenu": {
       "enable": true,
+      "showState": false,
       "message": "Dans le menu principal."
     },
     "inInventory": {
       "enable": false,
+      "showState": true,
       "message": "Dans l'inventaire."
     }
   }
